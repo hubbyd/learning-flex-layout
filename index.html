@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浮动·产品布局</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    li{
+        list-style: none;
+    }
+    .product{
+        margin: 50px auto;
+        border: 1px solid #ddd;
+        width: 1200px;
+        height: 418px;
+        border-radius: 10px;        
+    }
+    .product ul{
+       display: flex;
+       justify-content: space-between;
+       padding: 90px 40px 90px 60px;
+       height: 418px;
+       flex-wrap: wrap;
+       align-content: space-between;
+    }
+    .product li{
+        display: flex;
+        height: 88px;
+        width: 500px;
+    }
+    .product .pic img{
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+    }
+    .product .pic{
+        margin-right: 15px;
+    }
+    .product .txt h4{
+        line-height: 40px;
+        color: #333;
+        font-weight: normal;
+    }
+    .product .txt p{
+        font-size: 14px;
+        color: #666;
+    }
+</style>
+<body>
+    <div class="product">
+        <ul>
+            <li>
+                <div class="pic">
+                    <img src="./1680747969971_1a409513.jpg" alt="">
+                </div>
+            <div class="txt">
+                <h4>一键发布多端</h4>
+                <p>发布视频到抖音短视频、西瓜视频及今日头条</p>
+            </div></li>
+            <li><div class="pic">
+                <img src="./1687750285972119.png" alt="">
+            </div>
+            <div class="txt">
+                <h4>管理视频内容</h4>
+                <p>支持修改已发布稿件状态和实时查询视频审核状态/p>
+            </div></li>
+            <li><div class="pic">
+                <img src="./7331f0a5be410cbb8f6cb478fdf5159eb15cbb5235b90-Yw3lcY_fw658.webp" alt="">
+            </div>
+            <div class="txt">
+                <h4>发布携带组件</h4>
+                <p>支持分享内容携带小程序、地理位置信息等组件，扩展内容及突出地域性</p>
+            </div></li>
+            <li><div class="pic">
+                <img src="./fccd46ce1656f5eab3962bd6fe31663767c89a5b7eece-M3OyhZ_fw658.webp" alt="">
+            </div>
+            <div class="txt">
+                <h4>数据评估分析</h4>
+                <p>获取视频在对应产品内的数据表现、获取抖音热点，及时进行表现评估</p>
+            </div></li>
+        </ul>
+    </div>
+</body>
+</html>
